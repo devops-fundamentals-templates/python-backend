@@ -17,7 +17,7 @@ api = Api(app)
 
 @app.route("/health", methods=["GET"])
 def health_check():
-    return jsonify({"status": "ok"})
+    return jsonify({"status": "ok", "message": "Health check passed."})
 
 
 # Define the resources

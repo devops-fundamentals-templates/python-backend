@@ -9,7 +9,7 @@ class HealthTests(unittest.TestCase):
             response = client.get("/health")
 
         self.assertEqual(response.status_code, 200)
-        self.assertEqual(response.get_json(), {"status": "ok"})
+        self.assertEqual(response.get_json(), {"status": "ok", "message": "Health check passed."})
 
 
 if __name__ == "__main__":
